@@ -1,4 +1,4 @@
-# Smart Study Planner (MERN)
+# Smart Study Planner 
 
 ## 🚀 Live Demo
 
