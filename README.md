@@ -1,5 +1,9 @@
 # Smart Study Planner (MERN)
 
+## 🚀 Live Demo
+
+[Smart Study Planner](https://smart-study-plan-1.netlify.app/)
+
 A web app where students plan study sessions, get in-app reminder labels and track daily progress.
 
 ## Features
